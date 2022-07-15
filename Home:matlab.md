@@ -4,3 +4,4 @@ Welcome to the Software-installation wiki!
 * "libtinfo.so" ?? has to be installed that will make Vivado 2020.* to run.
 * There is a problem for running matlab R2019a in Ubuntu 20.04. R2020b in steads.
 * While installing Vivado, click on "Vitis" insteads of "Vivado". "Vitis" will install all the software needed. "Vivado" will miss "Vitis" that is needed by RFDC.
+# MATLAB
